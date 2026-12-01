@@ -1,0 +1,57 @@
+
+@import "tailwindcss";
+
+@theme {
+    --color-deep-twilight: #03045eff;
+    --color-french-blue: #023e8aff;
+    --color-bright-teal-blue: #0077b6ff;
+    --color-blue-green: #0096c7ff;
+    --color-turquoise-surf: #00b4d8ff;
+    --color-sky-aqua: #48cae4ff;
+    --color-frosted-blue: #90e0efff;
+    --color-frosted-blue-2: #ade8f4ff;
+    --color-light-cyan: #caf0f8ff;
+
+    --color-onyx-l0: hsl(0, 0%, 0%);
+    --color-onyx-l1: hsl(0, 0%, 7%);
+    --color-onyx-l2: hsl(0, 0%, 10%);
+    --color-onyx-l3: hsl(0, 0%, 14%);
+
+    --color-white-l0: hsl(0, 0%, 100%);
+    --color-white-l1: hsl(0, 0%, 95%);
+    --color-white-l2: hsl(0, 0%, 85%);
+    --color-white-l3: hsl(0, 0%, 70%);
+
+    --color-base-accent-l1: var(--color-sky-aqua);
+    --color-base-accent-l2: var(--color-turquoise-surf);
+    --color-base-accent-l3: var(--color-blue-green);
+    --color-base-accent-l4: var(--color-bright-teal-blue);
+}
+
+@layer base {
+    :root {
+        --color-main-l0: var(--color-onyx-l0);
+        --color-main-l1: var(--color-onyx-l1);
+        --color-main-l2: var(--color-onyx-l2);
+        --color-main-l3: var(--color-onyx-l3);
+
+        --color-accent-l1: var(--color-base-accent-l1);
+        --color-accent-l2: var(--color-base-accent-l2);
+        --color-accent-l3: var(--color-base-accent-l3);
+        --color-accent-l4: var(--color-base-accent-l4);
+    }
+
+    .dark {
+        --color-main-l0: var(--color-onyx-l0);
+        --color-main-l1: var(--color-onyx-l1);
+        --color-main-l2: var(--color-onyx-l2);
+        --color-main-l3: var(--color-onyx-l3);
+    }
+
+    .light {
+        --color-main-l0: var(--color-white-l0);
+        --color-main-l1: var(--color-white-l1);
+        --color-main-l2: var(--color-white-l2);
+        --color-main-l3: var(--color-white-l3);
+    }
+}
